@@ -47,7 +47,7 @@ Do not run it as root.
 ## Usage
 
 ```
-tpm-fido2 [-tpm /dev/tpmrm0] [-state ~/.local/share/tpm-fido2/state] [-pinentry PATH] [-algorithms es256,es384]
+tpm-fido2 [-tpm /dev/tpmrm0] [-state ~/.local/share/tpm-fido2/state] [-pinentry PATH] [-algorithms es384,es256]
 ```
 
 It runs in the foreground until interrupted and prints the hidraw node once

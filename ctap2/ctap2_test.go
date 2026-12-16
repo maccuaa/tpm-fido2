@@ -415,7 +415,7 @@ func TestGetInfo(t *testing.T) {
 	if !bytes.Equal(get[[]byte](t, m, 3), AAGUID[:]) {
 		t.Fatal("aaguid")
 	}
-	if algs := get[[]credAlg](t, m, 10); fmt.Sprint(algs) != "[{-7 public-key} {-35 public-key}]" {
+	if algs := get[[]credAlg](t, m, 10); fmt.Sprint(algs) != "[{-35 public-key} {-7 public-key}]" {
 		t.Fatalf("algorithms %v", algs)
 	}
 	if get[int](t, m, 8) != 512 || get[int](t, m, 5) != 7609 {

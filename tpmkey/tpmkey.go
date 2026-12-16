@@ -53,7 +53,7 @@ const (
 )
 
 // Algs lists the credential algorithms, most preferred first.
-var Algs = []Alg{ES256, ES384}
+var Algs = []Alg{ES384, ES256}
 
 type algParams struct {
 	name    string
